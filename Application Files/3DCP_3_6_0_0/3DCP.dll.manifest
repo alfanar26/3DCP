@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="3DCP.exe" version="3.6.0.0" publicKeyToken="fe8cac5c1caa63f8" language="en" processorArchitecture="msil" type="win32" />
+  <description asmv2:iconFile="1-c0f622eb.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Launcher.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!-- UAC Manifest Options
+             If you want to change the Windows User Account Control level replace the 
+             requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+            Specifying requestedExecutionLevel element will disable file and registry virtualization. 
+            Remove this element if your application requires this virtualization for backwards
+            compatibility.
+        -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Launcher.exe" size="17752">
+      <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>aHFHlLz51faYpuF+ksFRF3IWleYBYIq6TMPFrs/pUoQ=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="1-c0f622eb.ico" size="50124">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>+Ual+LyvnPOfYK6/FezRbCywt1VHS0I7KVd/SRRdypY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="3DCP.exe" size="16652192">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>dB5D9hKjPrkADsf75n7RFutKCnvm0Uw104mJ2N082IM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- A list of the Windows versions that this application has been tested on
+           and is designed to work with. Uncomment the appropriate elements
+           and Windows will automatically select the most compatible environment. -->
+      <!-- Windows Vista -->
+      <!--<supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}" />-->
+      <!-- Windows 7 -->
+      <!--<supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}" />-->
+      <!-- Windows 8 -->
+      <!--<supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}" />-->
+      <!-- Windows 8.1 -->
+      <!--<supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}" />-->
+      <!-- Windows 10 -->
+      <!--<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" />-->
+    </application>
+  </compatibility>
+<publisherIdentity name="CN=3DCP Deployment" issuerKeyHash="b227e42eb074114401de7f26a6cc8d8ff592a08c" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>jsOse2gswXZelc+tca5oVCm1/DM=</DigestValue></Reference></SignedInfo><SignatureValue>kSyrkBBE3fdCitplE7sM92GnrcHEd04dy6kCI6Ey6D7IQiRaWNVQkbwwbZdOaJXI+AvG3yH3HjT2ypY8gOFPVY8WpGVfYod6dz11GcsTfO5C0p6JbCi0Y4Nilt9PzYOBnErhPKTxguSKqeqrS9heDAADlckW9zOG1g88inWt1d3OYKvkvNdNz8Vptm+yu+Xc2xBkUMuHgun/OjKTqUyGBwGUIbBxcrJUYAANdzGUYO2EiNypi5Zws8ZRJaHMVk810hmN88jg3n3FRkCci0P11VYkbu373H1S68kWv5iiw6XoxFlGxoZl766TN3y/ejy+1/4vMbXM+seVUApCxjfaqg==</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>zZa6wYQ3+52LHr+8mZ239RVk7libjBVTa+EJZFuBxncjClSr/jNCFL/motEKF3EBgt09vHzFdzLYarM7aPtAw9JX3kN0/TCPicxDUo2QxiX1d8q2K+EFbscwqPZP8kOaHRKFIzcOB+e/jo7dURHszJf4q+qHbRzV8ZMN9CjfGbxnLj4VyLIPligbji0lRFKv2S5BpCeTIfpjt7T9ZjW/BWn4fjTVvNAeic7JcTWWXAkRlaaqQKiLoM3kh2gPcItonYo1LnO3rqwwxCgxHxjOdPxcnhMLEGi6k4ZHmwbHouxfl6qwO9ZEh1145JxQ8uGO+t9LYUHCSwSSXMPAER95eQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="33fcb5295468ae71adcf955e76c12c687bacc38e" Description="" Url=""><as:assemblyIdentity name="3DCP.exe" version="3.6.0.0" publicKeyToken="fe8cac5c1caa63f8" language="en" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=3DCP Deployment</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>QyU2qRdCPM9rPM0g5vAO+e/QWl0=</DigestValue></Reference></SignedInfo><SignatureValue>v8isp2Ak4/9i8t+PYZS8lPeMEO9/7wsMK2W6+oM5uzAk3bJLiyGnrrK0LmTvazJpA1Iz3Xr6GCW4zucazRc4/qbalE5bns4iouh4vKbDy+Y/7haaWcXbizgIHqxMP2hNTL1cxXsjNNggxkfAcAnMC0cQPNqJQq7Zcwmb0gFLDtkR66GmkhiYHDPCLiN3rY5N3g1C/Q/zxApBnSb5EWupsI84exLs+yL41gP6GAyqtEGb4WOgIwKlx0OEmjKjracqeItWVxd6YkjYTYWRUbneK0MEtgl4DUyfnAbeeeJAlcnW95HhM+tzs9oOMiuxClcaUbWUNmItsEkrPyKf8T+kKg==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>zZa6wYQ3+52LHr+8mZ239RVk7libjBVTa+EJZFuBxncjClSr/jNCFL/motEKF3EBgt09vHzFdzLYarM7aPtAw9JX3kN0/TCPicxDUo2QxiX1d8q2K+EFbscwqPZP8kOaHRKFIzcOB+e/jo7dURHszJf4q+qHbRzV8ZMN9CjfGbxnLj4VyLIPligbji0lRFKv2S5BpCeTIfpjt7T9ZjW/BWn4fjTVvNAeic7JcTWWXAkRlaaqQKiLoM3kh2gPcItonYo1LnO3rqwwxCgxHxjOdPxcnhMLEGi6k4ZHmwbHouxfl6qwO9ZEh1145JxQ8uGO+t9LYUHCSwSSXMPAER95eQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDBDCCAeygAwIBAgIQEjZdjQ6iK6tKiLWtAmAD6jANBgkqhkiG9w0BAQUFADAaMRgwFgYDVQQDDA8zRENQIERlcGxveW1lbnQwHhcNMjYxMjAyMDgwOTMyWhcNMzYxMjAyMDgxOTMyWjAaMRgwFgYDVQQDDA8zRENQIERlcGxveW1lbnQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDNlrrBhDf7nYsev7yZnbf1FWTuWJuMFVNr4QlkW4HGdyMKVKv+M0IUv+ai0QoXcQGC3T28fMV3Mthqszto+0DD0lfeQ3T9MI+JzENSjZDGJfV3yrYr4QVuxzCo9k/yQ5odEoUjNw4H57+Ojt1REezMl/ir6odtHNXxkw30KN8ZvGcuPhXIsg+WKBuOLSVEUq/ZLkGkJ5Mh+mO3tP1mNb8Fafh+NNW80B6JzslxNZZcCRGVpqpAqIugzeSHaA9wi2idijUuc7eurDDEKDEfGM50/FyeEwsQaLqThkebBsei7F+XqrA71kSHXXjknFDy4Y7630thQcJLBJJcw8ARH3l5AgMBAAGjRjBEMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAdBgNVHQ4EFgQUsifkLrB0EUQB3n8mpsyNj/WSoIwwDQYJKoZIhvcNAQEFBQADggEBAIAxZUWRjUb8f6WfEVJUUj05e7EWWCqFPxUDbdUIC3+r6fk48bGAPhe0WXdW9vpVLSvSbu8WwfHjDMFniQ72ZwoYhWD17Nm88GSVTLpldr16XGsZIjxiuZ0SjcXQZXI2sOaEg9baNlgFbsMtQgix+UR/PDn5hlBdM8mQ7HBvDasw+vYAQiqZW+AydIGHsaaBJB1vTi6EfkTi4Up/UG0NUdOA5w0OZhLyqDeNZGmQKjDDyKG0ztuiMyS7UaJlGv9Y7jc5deLIVhC5re/z/TICI3t10ROJYA64ogzZ1/BlM3YF4I3tcJm1h/oOCrldRSlryYfAOJ4DXGupQse2cwCX+8s=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
